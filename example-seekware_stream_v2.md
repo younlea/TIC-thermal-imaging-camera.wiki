@@ -15,6 +15,7 @@ raspberrypi seeting.
   please check the step on the git page. you can install seekthermal sdk and fine sample source code.  
   
 2. download v4l2loopback package and build (sudo apt-get install linux-headers)  
+   if your raspberrypi os version have a problem, Please sudo apt update, sudo apt upgrade, sudo reboot ^^  
   
   $git clone https://github.com/umlaeute/v4l2loopback.git  
   $cd v4l2loopback  
