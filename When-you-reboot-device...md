@@ -13,5 +13,5 @@ sudo vim /etc/profile.d/bash_completion.sh
 And, If you want to start seekware-stream on booting time.   
 you can add below files for automatically launch.  
 sudo vim /etc/xdg/lxsession/LXDE-pi/autostart  
-> @lxterminal -e seekware-stream  
+> @lxterminal -e myMonitor.sh  
 
